@@ -1,0 +1,11 @@
+# dupefind has no third-party dependencies.
+#
+# It runs on the Python 3.9+ standard library alone, so this file is
+# intentionally empty apart from these notes. Install nothing:
+#
+#     python -m dupefind ~/Downloads --min-size 1MB
+#
+# If you prefer a console script, install the project itself:
+#
+#     pip install -e .
+#     dupefind ~/Downloads ~/Pictures --html report.html
