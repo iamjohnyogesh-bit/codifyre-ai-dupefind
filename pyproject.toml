@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dupefind"
+version = "1.0.0"
+description = "Find duplicate files by content and show the space they waste, with a self-contained HTML report"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["duplicates", "disk", "cleanup", "hash", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.scripts]
+dupefind = "dupefind.cli:main"
+
+[tool.setuptools]
+packages = ["dupefind"]
